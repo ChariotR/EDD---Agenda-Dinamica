@@ -1,0 +1,14 @@
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\bin\Debug\net8.0\EDDAgenda.exe
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\bin\Debug\net8.0\EDDAgenda.deps.json
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\bin\Debug\net8.0\EDDAgenda.runtimeconfig.json
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\bin\Debug\net8.0\EDDAgenda.dll
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\bin\Debug\net8.0\EDDAgenda.pdb
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.AssemblyInfoInputs.cache
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.AssemblyInfo.cs
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.csproj.CoreCompileInputs.cache
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.dll
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\refint\EDDAgenda.dll
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.pdb
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\EDDAgenda.genruntimeconfig.cache
+C:\Users\Abraham Pichardo\Desktop\EDDAgenda\obj\Debug\net8.0\ref\EDDAgenda.dll
